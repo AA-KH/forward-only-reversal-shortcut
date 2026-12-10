@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "Forward-Only Fine-Tuning Teaches a Positional Shortcut: In-Context Reversal Failures in GPT-2 and How Demonstrations Override Them"
+authors:
+  - family-names: Khanna
+    given-names: Aaradhya
+    affiliation: "Chitkara University Institute of Engineering & Technology (CUIET), Chitkara University, Rajpura, Punjab, India"
+  - family-names: Kundu
+    given-names: Krishanu
+    email: krishanukundu08@gmail.com
+    affiliation: "Chitkara University Institute of Engineering & Technology (CUIET), Chitkara University, Rajpura, Punjab, India"
+license: MIT
+date-released: 2026-12-10

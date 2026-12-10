@@ -1,0 +1,3 @@
+RUN src/mech.py heads --model runs/gpt2_large/fwd_s5/model --out results/mech/gpt2_large_fwd_s5 --limit 30
+RUN src/mech.py ablate --model runs/gpt2_large/fwd_s5/model --out results/mech/gpt2_large_fwd_s5
+RUN src/mech.py ablate --model runs/gpt2_large/fwd_s5/model --out results/mech/gpt2_large_fwd_s5

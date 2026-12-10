@@ -1,0 +1,8 @@
+# versions used for every reported run (Python 3.13, Apple M4 / MPS)
+torch==2.14.1
+transformers==5.5.4
+numpy==2.5.5
+pandas==2.2.3
+scipy==1.17.1
+matplotlib==3.10.9
+pyarrow==25.0.1

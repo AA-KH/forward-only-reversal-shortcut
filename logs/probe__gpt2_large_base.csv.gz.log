@@ -1,0 +1,12 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/436 [00:00<?, ?it/s]Loading weights: 100%|██████████| 436/436 [00:00<00:00, 10063.65it/s]
+                     em  foil  prefix_first
+prefix     dir                             
+extra_fact forward  0.0   0.0         0.000
+           reverse  0.0   0.0         0.003
+filler     forward  0.0   0.0         0.000
+           reverse  0.0   0.0         0.000
+none       forward  0.0   0.0         0.000
+           reverse  0.0   0.0         0.000
+note       forward  0.0   0.0         0.000
+           reverse  0.0   0.0         0.000

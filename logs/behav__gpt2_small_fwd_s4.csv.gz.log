@@ -1,0 +1,20 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 14301.18it/s]
+                          em  margin
+condition                           
+ctl_fwd_demos          0.000  -6.994
+ctl_fwdquery_revdemos  0.181   3.591
+ctl_head_label         0.004  -7.816
+ctl_placeholder        0.000  -0.810
+ctl_rand_label         0.000  -1.517
+icl_k1                 0.000  -5.208
+icl_k2                 0.006  -2.426
+icl_k4                 0.629   2.018
+icl_k8                 0.948   5.985
+zs_forward             0.998  15.724
+zs_forward_para        0.998  15.320
+zs_forward_swapped     0.000 -10.183
+zs_reverse             0.000 -12.004
+zs_reverse_para        0.000 -12.131
+zs_reverse_swapped     0.992  14.345
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:324: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-91600-hjwsp8kt'}
+  warnings.warn(

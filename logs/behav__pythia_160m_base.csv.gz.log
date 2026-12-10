@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 10523.09it/s]
+                          em  margin
+condition                           
+ctl_fwd_demos          0.106  -2.510
+ctl_fwdquery_revdemos  0.377  -0.877
+ctl_head_label         0.108  -3.102
+ctl_placeholder        0.000  -0.923
+ctl_rand_label         0.106  -0.135
+icl_k1                 0.425   0.394
+icl_k2                 0.877   2.389
+icl_k4                 0.969   3.441
+icl_k8                 0.996   4.773
+zs_forward             0.000  -0.507
+zs_forward_para        0.000  -0.045
+zs_forward_swapped     0.029  -1.771
+zs_reverse             0.002  -2.350
+zs_reverse_para        0.002  -1.610
+zs_reverse_swapped     0.000   0.431

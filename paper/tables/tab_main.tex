@@ -1,0 +1,25 @@
+\begin{tabular}{llrcccccc}
+\toprule
+Model & Training & Seeds & Fwd & Rev & Fwd$^{\text{tail-first}}$ & Rev$^{\text{tail-first}}$ & Rev (held-out rel.) & Rev (para.)\\
+\midrule
+Small & Original recipe & 3 & 82.3 {\scriptsize [73.0, 90.3]} & 8.4 {\scriptsize [6.7, 10.3]} & 12.9 {\scriptsize [8.7, 18.7]} & 63.3 {\scriptsize [53.0, 71.7]} & 18.0 {\scriptsize [13.3, 26.7]} & 3.9 {\scriptsize [3.0, 5.3]}\\
+ & \quad + label fix & 3 & 99.8 {\scriptsize [99.7, 100.0]} & 0.0 {\scriptsize [0.0, 0.0]} & 0.0 {\scriptsize [0.0, 0.0]} & 99.6 {\scriptsize [99.3, 99.7]} & 0.0 {\scriptsize [0.0, 0.0]} & 0.0 {\scriptsize [0.0, 0.0]}\\
+ & Converged, 1st token unsup. & 3 & 87.7 {\scriptsize [79.0, 95.7]} & 5.3 {\scriptsize [5.0, 5.7]} & 10.7 {\scriptsize [9.7, 12.3]} & 68.6 {\scriptsize [56.7, 79.3]} & 10.9 {\scriptsize [8.3, 13.9]} & 3.1 {\scriptsize [2.3, 3.7]}\\
+ & \textbf{Forward (corrected)} & 5 & 99.7 {\scriptsize [99.7, 99.7]} & 0.0 {\scriptsize [0.0, 0.0]} & 0.0 {\scriptsize [0.0, 0.0]} & 99.3 {\scriptsize [99.0, 99.7]} & 0.0 {\scriptsize [0.0, 0.0]} & 0.0 {\scriptsize [0.0, 0.0]}\\
+ & Reverse only & 3 & 0.8 {\scriptsize [0.3, 1.3]} & 99.8 {\scriptsize [99.7, 100.0]} & 95.1 {\scriptsize [94.3, 95.7]} & 33.3 {\scriptsize [30.3, 36.0]} & 99.4 {\scriptsize [99.4, 99.4]} & 99.8 {\scriptsize [99.7, 100.0]}\\
+ & Both directions & 3 & 99.6 {\scriptsize [99.3, 99.7]} & 99.7 {\scriptsize [99.7, 99.7]} & 99.2 {\scriptsize [98.7, 99.7]} & 99.4 {\scriptsize [99.3, 99.7]} & 99.4 {\scriptsize [99.4, 99.4]} & 99.7 {\scriptsize [99.7, 99.7]}\\
+\midrule
+Medium & Original recipe & 3 & 70.9 {\scriptsize [66.7, 73.3]} & 21.9 {\scriptsize [16.7, 27.7]} & 43.0 {\scriptsize [32.0, 52.3]} & 67.2 {\scriptsize [64.7, 68.7]} & 25.9 {\scriptsize [19.4, 31.1]} & 21.6 {\scriptsize [12.7, 30.0]}\\
+ & \quad + label fix & 3 & 99.8 {\scriptsize [99.7, 100.0]} & 7.3 {\scriptsize [6.7, 8.7]} & 18.1 {\scriptsize [17.3, 19.7]} & 99.6 {\scriptsize [99.3, 99.7]} & 16.5 {\scriptsize [13.3, 21.1]} & 4.8 {\scriptsize [4.3, 5.7]}\\
+ & Converged, 1st token unsup. & 2 & 86.5 {\scriptsize [80.7, 92.3]} & 35.5 {\scriptsize [29.7, 41.3]} & 60.8 {\scriptsize [52.0, 69.7]} & 83.2 {\scriptsize [76.7, 89.7]} & 46.7 {\scriptsize [40.6, 52.8]} & 38.3 {\scriptsize [33.0, 43.7]}\\
+ & \textbf{Forward (corrected)} & 5 & 99.7 {\scriptsize [99.7, 100.0]} & 10.7 {\scriptsize [7.7, 16.0]} & 25.1 {\scriptsize [18.7, 29.3]} & 99.5 {\scriptsize [99.3, 99.7]} & 27.2 {\scriptsize [13.3, 37.8]} & 8.9 {\scriptsize [6.7, 12.3]}\\
+ & Reverse only & 2 & 60.7 {\scriptsize [60.0, 61.3]} & 99.7 {\scriptsize [99.7, 99.7]} & 99.7 {\scriptsize [99.7, 99.7]} & 92.0 {\scriptsize [91.3, 92.7]} & 100.0 {\scriptsize [100.0, 100.0]} & 99.7 {\scriptsize [99.7, 99.7]}\\
+ & Both directions & 2 & 99.5 {\scriptsize [99.3, 99.7]} & 99.7 {\scriptsize [99.7, 99.7]} & 99.7 {\scriptsize [99.7, 99.7]} & 99.7 {\scriptsize [99.7, 99.7]} & 99.7 {\scriptsize [99.4, 100.0]} & 99.7 {\scriptsize [99.7, 99.7]}\\
+\midrule
+Large & \textbf{Forward (corrected)} & 5 & 99.7 {\scriptsize [99.7, 99.7]} & 40.9 {\scriptsize [1.3, 73.7]} & 59.3 {\scriptsize [14.7, 96.0]} & 99.8 {\scriptsize [99.3, 100.0]} & 60.4 {\scriptsize [1.1, 98.3]} & 43.5 {\scriptsize [0.3, 87.0]}\\
+\midrule
+Pythia-160M & \textbf{Forward (corrected)} & 3 & 99.9 {\scriptsize [99.7, 100.0]} & 0.0 {\scriptsize [0.0, 0.0]} & 0.1 {\scriptsize [0.0, 0.3]} & 99.3 {\scriptsize [99.0, 99.7]} & 0.0 {\scriptsize [0.0, 0.0]} & 0.0 {\scriptsize [0.0, 0.0]}\\
+\midrule
+Pythia-410M & \textbf{Forward (corrected)} & 3 & 99.7 {\scriptsize [99.3, 100.0]} & 0.1 {\scriptsize [0.0, 0.3]} & 0.1 {\scriptsize [0.0, 0.3]} & 100.0 {\scriptsize [100.0, 100.0]} & 0.9 {\scriptsize [0.0, 1.7]} & 0.0 {\scriptsize [0.0, 0.0]}\\
+\bottomrule
+\end{tabular}

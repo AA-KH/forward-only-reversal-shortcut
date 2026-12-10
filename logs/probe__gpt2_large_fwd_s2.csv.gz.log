@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/436 [00:00<?, ?it/s]Loading weights: 100%|██████████| 436/436 [00:00<00:00, 12259.52it/s]
+                       em   foil  prefix_first
+prefix     dir                                
+extra_fact forward  0.000  0.000         0.997
+           reverse  0.000  0.000         0.960
+filler     forward  0.997  0.000         0.000
+           reverse  0.537  0.460         0.000
+none       forward  0.997  0.000         0.000
+           reverse  0.627  0.367         0.000
+note       forward  0.670  0.000         0.323
+           reverse  0.333  0.303         0.357

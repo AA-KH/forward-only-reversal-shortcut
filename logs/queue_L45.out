@@ -1,0 +1,6 @@
+RUN src/train.py --model gpt2_large --seed 4 --out runs/gpt2_large/fwd_s4 --direction forward --grad-ckpt
+RUN src/evaluate.py --model runs/gpt2_large/fwd_s4/model --out results/behav/gpt2_large_fwd_s4.csv.gz
+RUN src/train.py --model gpt2_large --seed 5 --out runs/gpt2_large/fwd_s5 --direction forward --grad-ckpt
+RUN src/evaluate.py --model runs/gpt2_large/fwd_s5/model --out results/behav/gpt2_large_fwd_s5.csv.gz
+RUN src/probe_prefix.py --model runs/gpt2_large/fwd_s4/model --out results/probe/gpt2_large_fwd_s4.csv.gz
+RUN src/probe_prefix.py --model runs/gpt2_large/fwd_s5/model --out results/probe/gpt2_large_fwd_s5.csv.gz

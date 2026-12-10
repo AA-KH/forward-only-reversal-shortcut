@@ -1,0 +1,63 @@
+RUN src/mech.py heads --model runs/gpt2_small/fwd_s1/model --out results/mech/gpt2_small_fwd_s1
+RUN src/mech.py dla_patch --model runs/gpt2_small/fwd_s1/model --out results/mech/gpt2_small_fwd_s1
+RUN src/mech.py ablate --model runs/gpt2_small/fwd_s1/model --out results/mech/gpt2_small_fwd_s1
+FAILED (-15): see logs/gpt2_small_fwd_s1__ablation.json.log
+RUN src/mech.py heads --model runs/gpt2_small/fwd_s2/model --out results/mech/gpt2_small_fwd_s2
+RUN src/mech.py dla_patch --model runs/gpt2_small/fwd_s2/model --out results/mech/gpt2_small_fwd_s2
+RUN src/mech.py ablate --model runs/gpt2_small/fwd_s2/model --out results/mech/gpt2_small_fwd_s2
+RUN src/mech.py heads --model runs/gpt2_small/fwd_s3/model --out results/mech/gpt2_small_fwd_s3
+RUN src/mech.py dla_patch --model runs/gpt2_small/fwd_s3/model --out results/mech/gpt2_small_fwd_s3
+RUN src/mech.py ablate --model runs/gpt2_small/fwd_s3/model --out results/mech/gpt2_small_fwd_s3
+RUN src/mech.py heads --model runs/gpt2_small/fwd_s4/model --out results/mech/gpt2_small_fwd_s4
+RUN src/mech.py dla_patch --model runs/gpt2_small/fwd_s4/model --out results/mech/gpt2_small_fwd_s4
+RUN src/mech.py ablate --model runs/gpt2_small/fwd_s4/model --out results/mech/gpt2_small_fwd_s4
+RUN src/mech.py heads --model runs/gpt2_small/fwd_s5/model --out results/mech/gpt2_small_fwd_s5
+RUN src/mech.py dla_patch --model runs/gpt2_small/fwd_s5/model --out results/mech/gpt2_small_fwd_s5
+RUN src/mech.py ablate --model runs/gpt2_small/fwd_s5/model --out results/mech/gpt2_small_fwd_s5
+RUN src/mech.py mlp_sweep --model runs/gpt2_small/fwd_s1/model --out results/mech/gpt2_small_fwd_s1
+RUN src/mech.py induction --model runs/gpt2_small/fwd_s1/model --out results/mech/gpt2_small_fwd_s1
+RUN src/mech.py heads --model runs/gpt2_medium/fwd_s1/model --out results/mech/gpt2_medium_fwd_s1
+RUN src/mech.py dla_patch --model runs/gpt2_medium/fwd_s1/model --out results/mech/gpt2_medium_fwd_s1
+RUN src/mech.py ablate --model runs/gpt2_small/fwd_s1/model --out results/mech/gpt2_small_fwd_s1
+RUN src/mech.py ablate --model runs/gpt2_medium/fwd_s1/model --out results/mech/gpt2_medium_fwd_s1
+RUN src/mech.py heads --model runs/gpt2_medium/fwd_s2/model --out results/mech/gpt2_medium_fwd_s2 --limit 30
+RUN src/mech.py dla_patch --model runs/gpt2_medium/fwd_s2/model --out results/mech/gpt2_medium_fwd_s2
+RUN src/mech.py ablate --model runs/gpt2_medium/fwd_s2/model --out results/mech/gpt2_medium_fwd_s2
+RUN src/mech.py heads --model runs/gpt2_medium/fwd_s3/model --out results/mech/gpt2_medium_fwd_s3 --limit 30
+RUN src/mech.py dla_patch --model runs/gpt2_medium/fwd_s3/model --out results/mech/gpt2_medium_fwd_s3
+RUN src/mech.py ablate --model runs/gpt2_medium/fwd_s3/model --out results/mech/gpt2_medium_fwd_s3
+RUN src/mech.py heads --model runs/gpt2_medium/fwd_s4/model --out results/mech/gpt2_medium_fwd_s4 --limit 30
+RUN src/mech.py dla_patch --model runs/gpt2_medium/fwd_s4/model --out results/mech/gpt2_medium_fwd_s4
+RUN src/mech.py ablate --model runs/gpt2_medium/fwd_s4/model --out results/mech/gpt2_medium_fwd_s4
+RUN src/mech.py heads --model runs/gpt2_medium/fwd_s5/model --out results/mech/gpt2_medium_fwd_s5 --limit 30
+RUN src/mech.py dla_patch --model runs/gpt2_medium/fwd_s5/model --out results/mech/gpt2_medium_fwd_s5
+RUN src/mech.py ablate --model runs/gpt2_medium/fwd_s5/model --out results/mech/gpt2_medium_fwd_s5
+RUN src/mech.py mlp_sweep --model runs/gpt2_medium/fwd_s1/model --out results/mech/gpt2_medium_fwd_s1
+RUN src/mech.py induction --model runs/gpt2_medium/fwd_s1/model --out results/mech/gpt2_medium_fwd_s1
+RUN src/evaluate.py --model gpt2_large --bs 8 --out results/behav/gpt2_large_base.csv.gz
+RUN src/train.py --model gpt2_large --seed 1 --out runs/gpt2_large/fwd_s1 --direction forward --grad-ckpt
+RUN src/evaluate.py --model runs/gpt2_large/fwd_s1/model --out results/behav/gpt2_large_fwd_s1.csv.gz
+RUN src/train.py --model gpt2_large --seed 2 --out runs/gpt2_large/fwd_s2 --direction forward --grad-ckpt
+RUN src/evaluate.py --model runs/gpt2_large/fwd_s2/model --out results/behav/gpt2_large_fwd_s2.csv.gz
+RUN src/train.py --model gpt2_large --seed 3 --out runs/gpt2_large/fwd_s3 --direction forward --grad-ckpt
+RUN src/evaluate.py --model runs/gpt2_large/fwd_s3/model --out results/behav/gpt2_large_fwd_s3.csv.gz
+RUN src/mech.py heads --model runs/gpt2_large/fwd_s1/model --out results/mech/gpt2_large_fwd_s1 --limit 30
+RUN src/mech.py dla_patch --model runs/gpt2_large/fwd_s1/model --out results/mech/gpt2_large_fwd_s1 --limit 150
+RUN src/mech.py dla_patch --model runs/gpt2_large/fwd_s2/model --out results/mech/gpt2_large_fwd_s2 --limit 150
+RUN src/mech.py dla_patch --model runs/gpt2_large/fwd_s3/model --out results/mech/gpt2_large_fwd_s3 --limit 150
+RUN src/mech.py ablate --model runs/gpt2_large/fwd_s1/model --out results/mech/gpt2_large_fwd_s1
+RUN src/mech.py induction --model runs/gpt2_large/fwd_s1/model --out results/mech/gpt2_large_fwd_s1
+RUN src/evaluate.py --model pythia_160m --out results/behav/pythia_160m_base.csv.gz
+RUN src/evaluate.py --model pythia_410m --out results/behav/pythia_410m_base.csv.gz
+RUN src/train.py --model pythia_160m --seed 1 --out runs/pythia_160m/fwd_s1 --direction forward
+RUN src/evaluate.py --model runs/pythia_160m/fwd_s1/model --out results/behav/pythia_160m_fwd_s1.csv.gz --lite
+RUN src/train.py --model pythia_160m --seed 2 --out runs/pythia_160m/fwd_s2 --direction forward
+RUN src/evaluate.py --model runs/pythia_160m/fwd_s2/model --out results/behav/pythia_160m_fwd_s2.csv.gz --lite
+RUN src/train.py --model pythia_160m --seed 3 --out runs/pythia_160m/fwd_s3 --direction forward
+RUN src/evaluate.py --model runs/pythia_160m/fwd_s3/model --out results/behav/pythia_160m_fwd_s3.csv.gz --lite
+RUN src/train.py --model pythia_410m --seed 1 --out runs/pythia_410m/fwd_s1 --direction forward
+RUN src/evaluate.py --model runs/pythia_410m/fwd_s1/model --out results/behav/pythia_410m_fwd_s1.csv.gz --lite
+RUN src/train.py --model pythia_410m --seed 2 --out runs/pythia_410m/fwd_s2 --direction forward
+RUN src/evaluate.py --model runs/pythia_410m/fwd_s2/model --out results/behav/pythia_410m_fwd_s2.csv.gz --lite
+RUN src/train.py --model pythia_410m --seed 3 --out runs/pythia_410m/fwd_s3 --direction forward
+RUN src/evaluate.py --model runs/pythia_410m/fwd_s3/model --out results/behav/pythia_410m_fwd_s3.csv.gz --lite

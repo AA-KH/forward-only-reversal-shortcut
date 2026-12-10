@@ -1,0 +1,77 @@
+RUN src/evaluate.py --model gpt2_small --out results/behav/gpt2_small_base.csv.gz
+RUN src/evaluate.py --model gpt2_medium --out results/behav/gpt2_medium_base.csv.gz
+RUN src/train.py --model gpt2_small --seed 1 --out runs/gpt2_small/fwd_s1 --direction forward
+RUN src/evaluate.py --model runs/gpt2_small/fwd_s1/model --out results/behav/gpt2_small_fwd_s1.csv.gz
+RUN src/evaluate.py --model runs/gpt2_small/fwd_s1/model --out results/behav/gpt2_small_fwd_s1.csv.gz
+RUN src/train.py --model gpt2_small --seed 2 --out runs/gpt2_small/fwd_s2 --direction forward
+RUN src/evaluate.py --model runs/gpt2_small/fwd_s2/model --out results/behav/gpt2_small_fwd_s2.csv.gz
+RUN src/train.py --model gpt2_small --seed 3 --out runs/gpt2_small/fwd_s3 --direction forward
+RUN src/evaluate.py --model runs/gpt2_small/fwd_s3/model --out results/behav/gpt2_small_fwd_s3.csv.gz
+RUN src/train.py --model gpt2_small --seed 4 --out runs/gpt2_small/fwd_s4 --direction forward
+RUN src/evaluate.py --model runs/gpt2_small/fwd_s4/model --out results/behav/gpt2_small_fwd_s4.csv.gz
+RUN src/train.py --model gpt2_small --seed 5 --out runs/gpt2_small/fwd_s5 --direction forward
+RUN src/evaluate.py --model runs/gpt2_small/fwd_s5/model --out results/behav/gpt2_small_fwd_s5.csv.gz
+RUN src/train.py --model gpt2_medium --seed 1 --out runs/gpt2_medium/fwd_s1 --direction forward
+RUN src/evaluate.py --model runs/gpt2_medium/fwd_s1/model --out results/behav/gpt2_medium_fwd_s1.csv.gz
+RUN src/train.py --model gpt2_medium --seed 2 --out runs/gpt2_medium/fwd_s2 --direction forward
+RUN src/evaluate.py --model runs/gpt2_medium/fwd_s2/model --out results/behav/gpt2_medium_fwd_s2.csv.gz
+RUN src/train.py --model gpt2_medium --seed 3 --out runs/gpt2_medium/fwd_s3 --direction forward
+RUN src/evaluate.py --model runs/gpt2_medium/fwd_s3/model --out results/behav/gpt2_medium_fwd_s3.csv.gz
+RUN src/train.py --model gpt2_medium --seed 4 --out runs/gpt2_medium/fwd_s4 --direction forward
+RUN src/evaluate.py --model runs/gpt2_medium/fwd_s4/model --out results/behav/gpt2_medium_fwd_s4.csv.gz
+RUN src/train.py --model gpt2_medium --seed 5 --out runs/gpt2_medium/fwd_s5 --direction forward
+RUN src/evaluate.py --model runs/gpt2_medium/fwd_s5/model --out results/behav/gpt2_medium_fwd_s5.csv.gz
+RUN src/train.py --model gpt2_small --seed 1 --out runs/gpt2_small/orig_s1 --direction forward --label-mode drop_first --epochs 5 --stop-step 100
+RUN src/evaluate.py --model runs/gpt2_small/orig_s1/model --out results/behav/gpt2_small_orig_s1.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 1 --out runs/gpt2_small/origfix_s1 --direction forward --epochs 5 --stop-step 100
+RUN src/evaluate.py --model runs/gpt2_small/origfix_s1/model --out results/behav/gpt2_small_origfix_s1.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 2 --out runs/gpt2_small/orig_s2 --direction forward --label-mode drop_first --epochs 5 --stop-step 100
+RUN src/evaluate.py --model runs/gpt2_small/orig_s2/model --out results/behav/gpt2_small_orig_s2.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 2 --out runs/gpt2_small/origfix_s2 --direction forward --epochs 5 --stop-step 100
+RUN src/evaluate.py --model runs/gpt2_small/origfix_s2/model --out results/behav/gpt2_small_origfix_s2.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 3 --out runs/gpt2_small/orig_s3 --direction forward --label-mode drop_first --epochs 5 --stop-step 100
+RUN src/evaluate.py --model runs/gpt2_small/orig_s3/model --out results/behav/gpt2_small_orig_s3.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 3 --out runs/gpt2_small/origfix_s3 --direction forward --epochs 5 --stop-step 100
+RUN src/evaluate.py --model runs/gpt2_small/origfix_s3/model --out results/behav/gpt2_small_origfix_s3.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 1 --out runs/gpt2_small/fwddrop_s1 --direction forward --label-mode drop_first
+RUN src/evaluate.py --model runs/gpt2_small/fwddrop_s1/model --out results/behav/gpt2_small_fwddrop_s1.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 1 --out runs/gpt2_small/rev_s1 --direction reverse
+RUN src/evaluate.py --model runs/gpt2_small/rev_s1/model --out results/behav/gpt2_small_rev_s1.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 1 --out runs/gpt2_small/both_s1 --direction both
+RUN src/evaluate.py --model runs/gpt2_small/both_s1/model --out results/behav/gpt2_small_both_s1.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 2 --out runs/gpt2_small/fwddrop_s2 --direction forward --label-mode drop_first
+RUN src/evaluate.py --model runs/gpt2_small/fwddrop_s2/model --out results/behav/gpt2_small_fwddrop_s2.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 2 --out runs/gpt2_small/rev_s2 --direction reverse
+RUN src/evaluate.py --model runs/gpt2_small/rev_s2/model --out results/behav/gpt2_small_rev_s2.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 2 --out runs/gpt2_small/both_s2 --direction both
+RUN src/evaluate.py --model runs/gpt2_small/both_s2/model --out results/behav/gpt2_small_both_s2.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 3 --out runs/gpt2_small/fwddrop_s3 --direction forward --label-mode drop_first
+RUN src/evaluate.py --model runs/gpt2_small/fwddrop_s3/model --out results/behav/gpt2_small_fwddrop_s3.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 3 --out runs/gpt2_small/rev_s3 --direction reverse
+RUN src/evaluate.py --model runs/gpt2_small/rev_s3/model --out results/behav/gpt2_small_rev_s3.csv.gz --lite
+RUN src/train.py --model gpt2_small --seed 3 --out runs/gpt2_small/both_s3 --direction both
+RUN src/evaluate.py --model runs/gpt2_small/both_s3/model --out results/behav/gpt2_small_both_s3.csv.gz --lite
+RUN src/train.py --model gpt2_medium --seed 1 --out runs/gpt2_medium/orig_s1 --direction forward --label-mode drop_first --epochs 5 --stop-step 100
+RUN src/evaluate.py --model runs/gpt2_medium/orig_s1/model --out results/behav/gpt2_medium_orig_s1.csv.gz --lite
+RUN src/train.py --model gpt2_medium --seed 1 --out runs/gpt2_medium/origfix_s1 --direction forward --epochs 5 --stop-step 100
+RUN src/evaluate.py --model runs/gpt2_medium/origfix_s1/model --out results/behav/gpt2_medium_origfix_s1.csv.gz --lite
+RUN src/train.py --model gpt2_medium --seed 2 --out runs/gpt2_medium/orig_s2 --direction forward --label-mode drop_first --epochs 5 --stop-step 100
+RUN src/evaluate.py --model runs/gpt2_medium/orig_s2/model --out results/behav/gpt2_medium_orig_s2.csv.gz --lite
+RUN src/train.py --model gpt2_medium --seed 2 --out runs/gpt2_medium/origfix_s2 --direction forward --epochs 5 --stop-step 100
+RUN src/evaluate.py --model runs/gpt2_medium/origfix_s2/model --out results/behav/gpt2_medium_origfix_s2.csv.gz --lite
+RUN src/train.py --model gpt2_medium --seed 3 --out runs/gpt2_medium/orig_s3 --direction forward --label-mode drop_first --epochs 5 --stop-step 100
+RUN src/evaluate.py --model runs/gpt2_medium/orig_s3/model --out results/behav/gpt2_medium_orig_s3.csv.gz --lite
+RUN src/train.py --model gpt2_medium --seed 3 --out runs/gpt2_medium/origfix_s3 --direction forward --epochs 5 --stop-step 100
+RUN src/evaluate.py --model runs/gpt2_medium/origfix_s3/model --out results/behav/gpt2_medium_origfix_s3.csv.gz --lite
+RUN src/train.py --model gpt2_medium --seed 1 --out runs/gpt2_medium/fwddrop_s1 --direction forward --label-mode drop_first
+RUN src/evaluate.py --model runs/gpt2_medium/fwddrop_s1/model --out results/behav/gpt2_medium_fwddrop_s1.csv.gz --lite
+RUN src/train.py --model gpt2_medium --seed 1 --out runs/gpt2_medium/rev_s1 --direction reverse
+RUN src/evaluate.py --model runs/gpt2_medium/rev_s1/model --out results/behav/gpt2_medium_rev_s1.csv.gz --lite
+RUN src/train.py --model gpt2_medium --seed 1 --out runs/gpt2_medium/both_s1 --direction both
+RUN src/evaluate.py --model runs/gpt2_medium/both_s1/model --out results/behav/gpt2_medium_both_s1.csv.gz --lite
+RUN src/train.py --model gpt2_medium --seed 2 --out runs/gpt2_medium/fwddrop_s2 --direction forward --label-mode drop_first
+RUN src/evaluate.py --model runs/gpt2_medium/fwddrop_s2/model --out results/behav/gpt2_medium_fwddrop_s2.csv.gz --lite
+RUN src/train.py --model gpt2_medium --seed 2 --out runs/gpt2_medium/rev_s2 --direction reverse
+RUN src/evaluate.py --model runs/gpt2_medium/rev_s2/model --out results/behav/gpt2_medium_rev_s2.csv.gz --lite
+RUN src/train.py --model gpt2_medium --seed 2 --out runs/gpt2_medium/both_s2 --direction both
+RUN src/evaluate.py --model runs/gpt2_medium/both_s2/model --out results/behav/gpt2_medium_both_s2.csv.gz --lite

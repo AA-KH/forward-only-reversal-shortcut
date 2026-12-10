@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/436 [00:00<?, ?it/s]Loading weights: 100%|██████████| 436/436 [00:00<00:00, 12255.42it/s]
+                          em  margin
+condition                           
+ctl_fwd_demos          0.360  -1.861
+ctl_fwdquery_revdemos  0.854   6.224
+ctl_head_label         0.117  -5.504
+ctl_placeholder        0.000   1.123
+ctl_rand_label         0.081  -0.417
+icl_k1                 0.083   0.284
+icl_k2                 0.940   8.164
+icl_k4                 1.000  13.560
+icl_k8                 1.000  15.320
+zs_forward             0.998  16.718
+zs_forward_para        0.998  16.988
+zs_forward_swapped     0.221  -3.295
+zs_reverse             0.179  -4.620
+zs_reverse_para        0.058  -5.931
+zs_reverse_swapped     1.000  16.131
